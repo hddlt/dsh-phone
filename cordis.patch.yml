@@ -1,0 +1,13 @@
+# dsh-phone bundle patch — single row.
+#
+# Registers the five phone_* tools through ctx.tools.
+#   adbPath: path to the adb executable. Omit to use DSH_PHONE_ADB or `adb`
+#            from PATH.
+#   devices: wireless adb targets (host:port) to `adb connect` when no device
+#            is attached. Leave empty to use only attached/USB devices.
+
+- insert:
+    - id: phone
+      name: "dsh-phone"
+      config:
+        devices: []
